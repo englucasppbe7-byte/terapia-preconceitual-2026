@@ -1,0 +1,50 @@
+MELHORES DO ANO 2026 — TERAPIA PRECONCEITUAL
+
+1. DEMONSTRAÇÃO: abra index.html no navegador (duplo clique após extrair o ZIP).
+   Use qualquer código novo para testar. Na área do organizador, senha: admin.
+   Os votos de demonstração ficam no próprio navegador, não são votos oficiais.
+
+2. VOTAÇÃO REAL EM UMA MESMA REDE WI-FI:
+   Instale Python 3.10 ou superior, se necessário. Extraia o ZIP. No Windows,
+   execute INICIAR.bat ou abra um terminal nessa pasta e execute python server.py.
+   Em Mac/Linux, use python3 server.py.
+   Abra http://localhost:8000 no computador anfitrião.
+   No Windows, execute ipconfig no terminal e identifique o endereço IPv4 da
+   conexão Wi-Fi (exemplo fictício: 192.168.1.10). Envie aos amigos o endereço
+   http://SEU-IP:8000 (substitua pelo IPv4 real). Todos precisam estar na mesma
+   rede; permita o acesso na rede privada no firewall, se solicitado. Redes
+   com isolamento de dispositivos podem impedir acesso. Mantenha o computador
+   ligado e o servidor em execução até a apresentação.
+
+3. CÓDIGOS E SENHA:
+   Na primeira execução, o servidor gera dados/acessos.json com seis códigos
+   únicos e uma senha aleatória do organizador. Envie cada código em privado a
+   um participante. Não compartilhe o arquivo de acessos ou a pasta dados.
+   Cada código aceita uma cédula completa. Todos podem votar em si mesmos e
+   escolher abstenção. Os seis nomes concorrem em todas as 20 categorias.
+   O banco SQLite armazena as cédulas separadas dos códigos usados; não há
+   identificação nominal nem registro de horário das cédulas pelo aplicativo.
+   Não é um sistema de anonimato criptográfico contra o operador do servidor.
+   A senha é exigida para acessar os totais; a senha 'admin' só vale no teste.
+   Não exclua a pasta dados após iniciar a votação oficial.
+
+4. RESULTADOS:
+   Entre em Área do organizador com a senha gerada. Atualize os resultados,
+   encerre a votação quando desejar, exporte o CSV e use o Modo telão.
+   Em caso de empate, todos os vencedores com maior votação são exibidos.
+
+5. ACESSO FORA DO WI-FI:
+   Para receber votos de qualquer lugar, é necessário hospedar o servidor
+   Python em um serviço com HTTPS, armazenamento persistente e porta pública
+   configurada por PORT. Configure DATA_DIR apontando para o disco persistente.
+   Use uma única instância do servidor e mantenha os segredos protegidos.
+   O serviço deve limitar tentativas de login e não registrar corpos de POST.
+   O servidor local é indicado para a rede privada, não para exposição direta
+   à internet. Não existe um endereço público já publicado neste pacote.
+
+6. BACKUP: encerre o servidor antes de copiar a pasta dados para um local seguro.
+   Guarde acessos.json em segredo. Para alterar a senha do administrador,
+   defina ADMIN_PASSWORD no ambiente do servidor antes de iniciar.
+
+Premiação de humor entre amigos: compartilhe as categorias com o grupo e
+respeite quem não quiser participar ou responder a alguma categoria.
